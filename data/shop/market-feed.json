@@ -2,39 +2,69 @@
   "schema_version": 1,
   "currency": "CNY",
   "language": "zh-CN",
-  "updated_at": "2026-11-22T11:37:55+00:00",
+  "updated_at": "2026-11-24T13:53:30+00:00",
   "products": {
     "CS1aC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-11-22T11:37:55+00:00",
+      "observed_at": "2026-11-24T13:53:30+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1bC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-11-22T11:37:55+00:00",
+      "observed_at": "2026-11-24T13:53:30+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1DC": {
       "cents": 3000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-11-22T11:37:55+00:00",
+      "observed_at": "2026-11-24T13:53:30+00:00",
       "reference_date": "2023-04-30"
     },
     "CSVH6C": {
       "cents": 2000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/23939.html",
-      "observed_at": "2026-11-22T11:37:55+00:00",
+      "observed_at": "2026-11-24T13:53:30+00:00",
       "reference_date": "2026-09-21"
     }
   },
   "cards": {},
   "news": [
+    {
+      "title": "宝可梦30周年上海盛典卡牌赛事即将开启！",
+      "date": "2026-11-24",
+      "source_url": "https://www.pokemon.cn/tcg/event/24869.html"
+    },
+    {
+      "title": "宝可梦30周年上海盛典主题商品即将发售！",
+      "date": "2026-11-24",
+      "source_url": "https://www.pokemon.cn/tcg/24911.html"
+    },
+    {
+      "title": "宝可梦30周年上海盛典集章之旅",
+      "date": "2026-11-24",
+      "source_url": "https://www.pokemon.cn/tcg/campaign/24854.html"
+    },
+    {
+      "title": "宝可梦30周年上海盛典：宝可梦卡牌艺术插画展即将开展！",
+      "date": "2026-11-23",
+      "source_url": "https://www.pokemon.cn/tcg/campaign/24810.html"
+    },
+    {
+      "title": "宝可梦30周年上海盛典筑梦工坊及非遗小课堂",
+      "date": "2026-11-23",
+      "source_url": "https://www.pokemon.cn/tcg/campaign/24816.html"
+    },
+    {
+      "title": "宝可梦卡牌城市赛2026年第五赛季第三批报名信息",
+      "date": "2026-11-23",
+      "source_url": "https://www.pokemon.cn/tcg/event/24802.html"
+    },
     {
       "title": "皮卡璀璨，闪耀相伴！ “璀璨晶耀 皮卡丘专属礼盒”即将发售！",
       "date": "2026-11-20",
@@ -84,33 +114,8 @@
       "title": "“宝可梦官方卡牌道馆-深圳 福田（斑斑马）”即将与大家见面",
       "date": "2026-11-06",
       "source_url": "https://www.pokemon.cn/tcg/campaign/24632.html"
-    },
-    {
-      "title": "宝可梦卡牌城市赛2026年第五赛季即将开启",
-      "date": "2026-11-06",
-      "source_url": "https://www.pokemon.cn/tcg/event/24652.html"
-    },
-    {
-      "title": "宝可梦9格活页收藏卡册 30周年庆典即将发售",
-      "date": "2026-11-06",
-      "source_url": "https://www.pokemon.cn/tcg/product/24659.html"
-    },
-    {
-      "title": "“2026宝可梦卡牌高级赛秋季场”正赛即将开启",
-      "date": "2026-11-04",
-      "source_url": "https://www.pokemon.cn/tcg/event/24641.html"
-    },
-    {
-      "title": "2026宝可梦集换式卡牌游戏官方认证裁判笔试细则",
-      "date": "2026-11-03",
-      "source_url": "https://www.pokemon.cn/tcg/event/24630.html"
-    },
-    {
-      "title": "胜利之星再现！ 2026道馆之星活动即将开启！",
-      "date": "2026-11-03",
-      "source_url": "https://www.pokemon.cn/tcg/event/24622.html"
     }
   ],
-  "news_observed_at": "2026-11-22T11:37:55+00:00",
+  "news_observed_at": "2026-11-24T13:53:30+00:00",
   "refresh_errors": []
 }
