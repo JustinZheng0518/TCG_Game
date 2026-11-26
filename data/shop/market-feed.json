@@ -2,39 +2,44 @@
   "schema_version": 1,
   "currency": "CNY",
   "language": "zh-CN",
-  "updated_at": "2026-11-25T13:08:08+00:00",
+  "updated_at": "2026-11-26T12:48:00+00:00",
   "products": {
     "CS1aC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-11-25T13:08:08+00:00",
+      "observed_at": "2026-11-26T12:48:00+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1bC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-11-25T13:08:08+00:00",
+      "observed_at": "2026-11-26T12:48:00+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1DC": {
       "cents": 3000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-11-25T13:08:08+00:00",
+      "observed_at": "2026-11-26T12:48:00+00:00",
       "reference_date": "2023-04-30"
     },
     "CSVH6C": {
       "cents": 2000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/23939.html",
-      "observed_at": "2026-11-25T13:08:08+00:00",
+      "observed_at": "2026-11-26T12:48:00+00:00",
       "reference_date": "2026-09-21"
     }
   },
   "cards": {},
   "news": [
+    {
+      "title": "“2026宝可梦卡牌福州超级赛”场外活动",
+      "date": "2026-11-26",
+      "source_url": "https://www.pokemon.cn/tcg/event/24934.html"
+    },
     {
       "title": "宝可梦30周年上海盛典卡牌赛事即将开启！",
       "date": "2026-11-24",
@@ -109,13 +114,8 @@
       "title": "全新宝可梦官方卡牌道馆与您相约！",
       "date": "2026-11-08",
       "source_url": "https://www.pokemon.cn/tcg/campaign/24665.html"
-    },
-    {
-      "title": "“宝可梦官方卡牌道馆-深圳 福田（斑斑马）”即将与大家见面",
-      "date": "2026-11-06",
-      "source_url": "https://www.pokemon.cn/tcg/campaign/24632.html"
     }
   ],
-  "news_observed_at": "2026-11-25T13:08:08+00:00",
+  "news_observed_at": "2026-11-26T12:48:00+00:00",
   "refresh_errors": []
 }
