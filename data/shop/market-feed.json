@@ -2,39 +2,54 @@
   "schema_version": 1,
   "currency": "CNY",
   "language": "zh-CN",
-  "updated_at": "2026-12-17T10:00:33+00:00",
+  "updated_at": "2026-12-18T09:48:39+00:00",
   "products": {
     "CS1aC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-17T10:00:33+00:00",
+      "observed_at": "2026-12-18T09:48:39+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1bC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-17T10:00:33+00:00",
+      "observed_at": "2026-12-18T09:48:39+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1DC": {
       "cents": 3000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-17T10:00:33+00:00",
+      "observed_at": "2026-12-18T09:48:39+00:00",
       "reference_date": "2023-04-30"
     },
     "CSVH6C": {
       "cents": 2000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/23939.html",
-      "observed_at": "2026-12-17T10:00:33+00:00",
+      "observed_at": "2026-12-18T09:48:39+00:00",
       "reference_date": "2026-09-21"
     }
   },
   "cards": {},
   "news": [
+    {
+      "title": "超越极限，划破长空！ 内含全新补充包“超群划空”的硬币套装及更多商品即将发售！",
+      "date": "2026-12-18",
+      "source_url": "https://www.pokemon.cn/tcg/product/23283.html"
+    },
+    {
+      "title": "噼啪闪烁，骤然现宝！ Pokémon宝石包第八弹即将发售",
+      "date": "2026-12-18",
+      "source_url": "https://www.pokemon.cn/tcg/product/25063.html"
+    },
+    {
+      "title": "新春迎鸿运，好礼送吉祥！ 2027宝可梦新春礼盒即将发售！",
+      "date": "2026-12-18",
+      "source_url": "https://www.pokemon.cn/tcg/product/25076.html"
+    },
     {
       "title": "“宝可梦官方卡牌道馆-南通”即将与大家见面",
       "date": "2026-12-16",
@@ -94,23 +109,8 @@
       "title": "“2026宝可梦卡牌福州超级赛”即将开启",
       "date": "2026-12-02",
       "source_url": "https://www.pokemon.cn/tcg/event/24975.html"
-    },
-    {
-      "title": "宝可梦卡牌城市赛2026年第五赛季第四批报名信息",
-      "date": "2026-11-30",
-      "source_url": "https://www.pokemon.cn/tcg/event/24940.html"
-    },
-    {
-      "title": "一起欢庆吧！特典卡“庆祝开场乐”兑换开启",
-      "date": "2026-11-27",
-      "source_url": "https://www.pokemon.cn/tcg/event/24951.html"
-    },
-    {
-      "title": "“2026宝可梦卡牌福州超级赛”购物站相关说明",
-      "date": "2026-11-27",
-      "source_url": "https://www.pokemon.cn/tcg/event/24947.html"
     }
   ],
-  "news_observed_at": "2026-12-17T10:00:33+00:00",
+  "news_observed_at": "2026-12-18T09:48:39+00:00",
   "refresh_errors": []
 }
