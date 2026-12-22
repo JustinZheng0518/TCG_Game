@@ -2,39 +2,44 @@
   "schema_version": 1,
   "currency": "CNY",
   "language": "zh-CN",
-  "updated_at": "2026-12-21T10:48:35+00:00",
+  "updated_at": "2026-12-22T10:25:58+00:00",
   "products": {
     "CS1aC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-21T10:48:35+00:00",
+      "observed_at": "2026-12-22T10:25:58+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1bC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-21T10:48:35+00:00",
+      "observed_at": "2026-12-22T10:25:58+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1DC": {
       "cents": 3000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-21T10:48:35+00:00",
+      "observed_at": "2026-12-22T10:25:58+00:00",
       "reference_date": "2023-04-30"
     },
     "CSVH6C": {
       "cents": 2000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/23939.html",
-      "observed_at": "2026-12-21T10:48:35+00:00",
+      "observed_at": "2026-12-22T10:25:58+00:00",
       "reference_date": "2026-09-21"
     }
   },
   "cards": {},
   "news": [
+    {
+      "title": "“宝可梦官方卡牌道馆-广州 番禺（兰螳花）”即将与大家见面",
+      "date": "2026-12-22",
+      "source_url": "https://www.pokemon.cn/tcg/campaign/25203.html"
+    },
     {
       "title": "“2026我的年度收藏册”特别活动即将开启",
       "date": "2026-12-21",
@@ -109,13 +114,8 @@
       "title": "“宝可梦官方卡牌道馆-南昌”即将与大家见面",
       "date": "2026-12-03",
       "source_url": "https://www.pokemon.cn/tcg/campaign/24979.html"
-    },
-    {
-      "title": "“宝可梦官方卡牌道馆-珠海”即将与大家见面",
-      "date": "2026-12-02",
-      "source_url": "https://www.pokemon.cn/tcg/campaign/24968.html"
     }
   ],
-  "news_observed_at": "2026-12-21T10:48:35+00:00",
+  "news_observed_at": "2026-12-22T10:25:58+00:00",
   "refresh_errors": []
 }
