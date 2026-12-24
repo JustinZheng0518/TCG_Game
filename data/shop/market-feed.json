@@ -2,39 +2,64 @@
   "schema_version": 1,
   "currency": "CNY",
   "language": "zh-CN",
-  "updated_at": "2026-12-22T10:25:58+00:00",
+  "updated_at": "2026-12-24T10:36:33+00:00",
   "products": {
     "CS1aC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-22T10:25:58+00:00",
+      "observed_at": "2026-12-24T10:36:33+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1bC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-22T10:25:58+00:00",
+      "observed_at": "2026-12-24T10:36:33+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1DC": {
       "cents": 3000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-22T10:25:58+00:00",
+      "observed_at": "2026-12-24T10:36:33+00:00",
       "reference_date": "2023-04-30"
     },
     "CSVH6C": {
       "cents": 2000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/23939.html",
-      "observed_at": "2026-12-22T10:25:58+00:00",
+      "observed_at": "2026-12-24T10:36:33+00:00",
       "reference_date": "2026-09-21"
     }
   },
   "cards": {},
   "news": [
+    {
+      "title": "潜流蜕变！“迷你龙”纪念徽章闪亮登场！",
+      "date": "2026-12-24",
+      "source_url": "https://www.pokemon.cn/tcg/campaign/25248.html"
+    },
+    {
+      "title": "“迷你龙”纪念磁吸贴领取活动登场，记录属于你的活动时光！",
+      "date": "2026-12-24",
+      "source_url": "https://www.pokemon.cn/tcg/campaign/25256.html"
+    },
+    {
+      "title": "“宝可梦官方卡牌道馆-杭州 滨康（莲叶童子）”即将与大家见面",
+      "date": "2026-12-23",
+      "source_url": "https://www.pokemon.cn/tcg/campaign/25239.html"
+    },
+    {
+      "title": "“宝可梦官方卡牌道馆-长沙 洋湖（火红不倒翁）”即将与大家见面",
+      "date": "2026-12-23",
+      "source_url": "https://www.pokemon.cn/tcg/campaign/25231.html"
+    },
+    {
+      "title": "“宝可梦官方卡牌道馆-无锡”即将与大家见面",
+      "date": "2026-12-23",
+      "source_url": "https://www.pokemon.cn/tcg/campaign/25221.html"
+    },
     {
       "title": "“宝可梦官方卡牌道馆-广州 番禺（兰螳花）”即将与大家见面",
       "date": "2026-12-22",
@@ -89,33 +114,8 @@
       "title": "“宝可梦官方卡牌道馆-厦门”即将与大家见面",
       "date": "2026-12-10",
       "source_url": "https://www.pokemon.cn/tcg/campaign/25043.html"
-    },
-    {
-      "title": "宝可梦30周年上海盛典欢庆继续！ 更多卡牌活动即将开启",
-      "date": "2026-12-09",
-      "source_url": "https://www.pokemon.cn/tcg/event/25034.html"
-    },
-    {
-      "title": "宝可梦30周年上海盛典 更多精彩活动即将开启！",
-      "date": "2026-12-09",
-      "source_url": "https://www.pokemon.cn/tcg/campaign/25022.html"
-    },
-    {
-      "title": "宝可梦卡牌城市赛2026年第五赛季第五批报名信息",
-      "date": "2026-12-07",
-      "source_url": "https://www.pokemon.cn/tcg/event/24985.html"
-    },
-    {
-      "title": "超越极限，划破长空！ 宝可梦卡牌全新补充包商品“超群划空”即将发售",
-      "date": "2026-12-06",
-      "source_url": "https://www.pokemon.cn/tcg/product/24995.html"
-    },
-    {
-      "title": "“宝可梦官方卡牌道馆-南昌”即将与大家见面",
-      "date": "2026-12-03",
-      "source_url": "https://www.pokemon.cn/tcg/campaign/24979.html"
     }
   ],
-  "news_observed_at": "2026-12-22T10:25:58+00:00",
+  "news_observed_at": "2026-12-24T10:36:33+00:00",
   "refresh_errors": []
 }
