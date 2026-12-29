@@ -2,39 +2,44 @@
   "schema_version": 1,
   "currency": "CNY",
   "language": "zh-CN",
-  "updated_at": "2026-12-28T11:47:51+00:00",
+  "updated_at": "2026-12-29T11:15:35+00:00",
   "products": {
     "CS1aC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-28T11:47:51+00:00",
+      "observed_at": "2026-12-29T11:15:35+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1bC": {
       "cents": 1000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-28T11:47:51+00:00",
+      "observed_at": "2026-12-29T11:15:35+00:00",
       "reference_date": "2023-04-30"
     },
     "CS1DC": {
       "cents": 3000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/16268.html",
-      "observed_at": "2026-12-28T11:47:51+00:00",
+      "observed_at": "2026-12-29T11:15:35+00:00",
       "reference_date": "2023-04-30"
     },
     "CSVH6C": {
       "cents": 2000,
       "kind": "official_msrp",
       "source_url": "https://www.pokemon.cn/tcg/product/23939.html",
-      "observed_at": "2026-12-28T11:47:51+00:00",
+      "observed_at": "2026-12-29T11:15:35+00:00",
       "reference_date": "2026-09-21"
     }
   },
   "cards": {},
   "news": [
+    {
+      "title": "新年活动惊喜连连！宝可梦明耀之星玩乐站战斗收服冲榜赛焕新开启！ Tcg 2026-12-29",
+      "date": "2026-12-29",
+      "source_url": "https://www.pokemon.cn/tcg/25340.html"
+    },
     {
       "title": "群星汇聚，决战在即！“道馆之星 决赛”即将开启！",
       "date": "2026-12-28",
@@ -104,13 +109,8 @@
       "title": "新春迎鸿运，好礼送吉祥！ 2027宝可梦新春礼盒即将发售！",
       "date": "2026-12-18",
       "source_url": "https://www.pokemon.cn/tcg/product/25076.html"
-    },
-    {
-      "title": "“宝可梦官方卡牌道馆-南通”即将与大家见面",
-      "date": "2026-12-16",
-      "source_url": "https://www.pokemon.cn/tcg/campaign/25168.html"
     }
   ],
-  "news_observed_at": "2026-12-28T11:47:51+00:00",
+  "news_observed_at": "2026-12-29T11:15:35+00:00",
   "refresh_errors": []
 }
